@@ -1,0 +1,105 @@
+/* Tema-variabler */
+$light-bg: #f4f4f4;
+$light-text: #222;
+$dark-bg: #1e1e1e;
+$dark-text: #f4f4f4;
+$card-bg: #fff;
+$button-bg: #007bff;
+$button-text: #fff;
+$radius: 12px;
+$padding: 1rem;
+$max-width: 400px;
+
+.app {
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: $max-width;
+}
+
+h1 {
+  margin: 0;
+}
+
+.light {
+  background: $light-bg;
+  color: $light-text;
+}
+
+.dark {
+  background: $dark-bg;
+  color: $dark-text;
+}
+
+.card {
+  max-width: $max-width;
+  width: 100%;
+  background: $card-bg;
+  padding: $padding;
+  border-radius: $radius;
+  margin: 1rem 0;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  animation: fadeIn 0.5s;
+}
+
+.setup {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.punchline {
+  margin-top: 0.5rem;
+}
+
+.button, .themeToggle {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: $radius;
+  cursor: pointer;
+  background: $button-bg;
+  color: $button-text;
+  font-weight: bold;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-top: 1rem;
+}
+
+.button:hover, .themeToggle:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.button:active, .themeToggle:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .app {
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .button, .themeToggle {
+    width: 100%;
+  }
+}

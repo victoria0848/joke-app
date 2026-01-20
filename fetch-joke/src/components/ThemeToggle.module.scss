@@ -1,0 +1,28 @@
+@import "../styles/variables.scss";
+
+.toggle {
+  align-self: flex-end;
+  margin-bottom: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: $radius;
+  cursor: pointer;
+  background: $color-button-bg;
+  color: $color-button-text;
+  border: none;
+  font-weight: bold;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  }
+
+  &:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  }
+
+  @media (max-width: 480px) {
+    font-size: 0.9rem;
+  }
+}

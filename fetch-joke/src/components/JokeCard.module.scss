@@ -1,0 +1,43 @@
+@import "../styles/variables.scss";
+
+.card {
+  max-width: $max-width;
+  width: 100%;
+  background: $color-card-bg;
+  padding: $padding;
+  border-radius: $radius;
+  margin: 1rem 0;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  opacity: 0;
+  animation: fadeIn 0.5s forwards;
+}
+
+.setup {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.punchline {
+  margin-top: 0.5rem;
+  color: $color-light-text;
+  font-size: 1rem;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Mobile tweak */
+@media (max-width: 480px) {
+  .setup {
+    font-size: 1rem;
+  }
+
+  .punchline {
+    font-size: 0.95rem;
+  }
+}
